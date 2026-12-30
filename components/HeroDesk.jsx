@@ -31,10 +31,10 @@ export default function HeroDesk() {
 
   return (
     <section id="top" ref={root} className="relative overflow-hidden pb-24 pt-32 md:pt-40">
-      <div data-field aria-hidden="true" className="absolute inset-x-0 top-0 h-[calc(100%-320px)] bg-cobalt will-change-[clip-path] md:h-[calc(100%-400px)]">
+      <div data-field aria-hidden="true" className="absolute inset-x-0 top-0 h-[calc(100%-320px)] bg-teal will-change-[clip-path] md:h-[calc(100%-400px)]">
         <svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMin slice" className="absolute inset-0 h-full w-full" fill="none">
-          {lanes.map(d => <path key={d} data-lane d={d} stroke="#5a66ff" strokeWidth="3" />)}
-          {lanes.map(d => <rect key={d} data-run width="30" height="11" rx="5.5" fill="#8791ff" className="invisible" />)}
+          {lanes.map(d => <path key={d} data-lane d={d} stroke="#1f8286" strokeWidth="3" />)}
+          {lanes.map(d => <rect key={d} data-run width="30" height="11" rx="5.5" fill="#5fb3b4" className="invisible" />)}
         </svg>
       </div>
       <div data-copy className="wrap relative text-center text-white">

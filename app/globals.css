@@ -6,13 +6,13 @@
 @custom-variant stage (@media (min-width: 1024px) and (min-height: 600px) and (prefers-reduced-motion: no-preference));
 
 @theme {
-  --color-cobalt: #2f3cff;
-  --color-deep: #1d27c4;
-  --color-ink: #0b0e2c;
-  --color-muted: #4c5073;
-  --color-lilac: #e2e6ff;
-  --color-mist: #f5f6fe;
-  --color-line: #d5d9f3;
+  --color-teal: #0b6468;
+  --color-deep: #07484b;
+  --color-ink: #071f24;
+  --color-muted: #44595d;
+  --color-mint: #dcefee;
+  --color-mist: #f2f9f8;
+  --color-line: #c9dfde;
   --color-apricot: #ffb48f;
   --font-display: var(--font-funnel-display), "Helvetica Neue", Arial, sans-serif;
   --font-sans: var(--font-funnel-sans), "Helvetica Neue", Arial, sans-serif;

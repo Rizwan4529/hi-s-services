@@ -6,14 +6,14 @@ import { desk } from '@/lib/site';
 
 const Rate = () => (
   <div className="grid gap-3">
-    {[['them', 'I’ve got $1,800 on it.'], ['us', 'He’s 12 miles out and can load at 8. $2,200.'], ['them', 'Best I can do is $2,050.'], ['us', 'Let me check with the driver.']].map(([w, t]) => <p key={t} data-bit className={`max-w-[84%] rounded-[20px] px-5 py-3 text-[17px] leading-snug ${w === 'us' ? 'justify-self-end rounded-br-[6px] bg-cobalt text-white' : 'justify-self-start rounded-bl-[6px] bg-white'}`}>{t}</p>)}
+    {[['them', 'I’ve got $1,800 on it.'], ['us', 'He’s 12 miles out and can load at 8. $2,200.'], ['them', 'Best I can do is $2,050.'], ['us', 'Let me check with the driver.']].map(([w, t]) => <p key={t} data-bit className={`max-w-[84%] rounded-[20px] px-5 py-3 text-[17px] leading-snug ${w === 'us' ? 'justify-self-end rounded-br-[6px] bg-teal text-white' : 'justify-self-start rounded-bl-[6px] bg-white'}`}>{t}</p>)}
     <div data-bit className="mt-2 flex items-end justify-between rounded-[20px] bg-ink p-5 text-white"><span className="text-[16px]">Opened at $1,800</span><b className="title text-[44px] leading-none!">$2,050</b></div>
   </div>
 );
 const Credit = () => (
   <div className="rounded-[24px] bg-white p-6">
     <p className="font-semibold">Average days to pay</p>
-    {[['Broker A', 24, 'bg-cobalt'], ['Broker B', 38, 'bg-cobalt'], ['Broker C', 71, 'bg-apricot']].map(([n, d, c]) => <div key={n} data-bit className="mt-6"><div className="flex items-baseline justify-between"><span>{n}</span><b className="title text-[32px]">{d}</b></div><div className="mt-2 h-4 rounded-full bg-lilac"><i data-grow className={`block h-full origin-left rounded-full ${c}`} style={{ width: `${(d / 71) * 100}%` }} /></div></div>)}
+    {[['Broker A', 24, 'bg-teal'], ['Broker B', 38, 'bg-teal'], ['Broker C', 71, 'bg-apricot']].map(([n, d, c]) => <div key={n} data-bit className="mt-6"><div className="flex items-baseline justify-between"><span>{n}</span><b className="title text-[32px]">{d}</b></div><div className="mt-2 h-4 rounded-full bg-mint"><i data-grow className={`block h-full origin-left rounded-full ${c}`} style={{ width: `${(d / 71) * 100}%` }} /></div></div>)}
     <p data-bit className="mt-6 rounded-[14px] bg-ink px-4 py-3 text-[16px] text-white">Broker C skipped. Too slow to pay.</p>
   </div>
 );
@@ -21,13 +21,13 @@ const Packet = () => (
   <div className="rounded-[24px] bg-white p-6">
     <p className="font-semibold">Carrier packet</p>
     {['Operating authority', 'W-9', 'Certificate of insurance', 'Broker-carrier agreement'].map(t => <p key={t} data-bit className="mt-3 flex items-center gap-3 rounded-[14px] bg-mist px-4 py-3.5"><Check />{t}</p>)}
-    <p data-bit className="mt-4 rounded-full bg-cobalt py-3.5 text-center font-semibold text-white">Sent to the broker</p>
+    <p data-bit className="mt-4 rounded-full bg-teal py-3.5 text-center font-semibold text-white">Sent to the broker</p>
   </div>
 );
 const Bill = () => (
   <div className="relative h-[400px]">
-    {[['Rate confirmation', 'bg-white', -4], ['Bill of lading', 'bg-white', 2.5], ['Proof of delivery', 'bg-white', -2]].map(([t, c, r], i) => <div key={t} data-bit className="absolute inset-x-0 top-0" style={{ top: i * 62 }}><div className={`mx-auto h-[200px] w-[86%] rounded-[20px] p-5 shadow-[0_8px_30px_-8px_rgb(11_14_44/.25)] ${c}`} style={{ transform: `rotate(${r}deg)` }}><b>{t}</b><i className="mt-4 block h-2 w-3/4 rounded bg-lilac" /><i className="mt-3 block h-2 w-1/2 rounded bg-lilac" /></div></div>)}
-    <div data-bit className="absolute inset-x-0" style={{ top: 190 }}><div className="mx-auto w-[86%] rotate-2 rounded-[20px] bg-ink p-6 text-white shadow-[0_18px_40px_-10px_rgb(11_14_44/.5)]"><p>Invoice</p><b className="title mt-3 block text-[46px] leading-none!">$2,050</b><p className="mt-5 flex items-center gap-2.5 font-semibold"><Check className="bg-apricot text-ink" />Ready to send</p></div></div>
+    {[['Rate confirmation', 'bg-white', -4], ['Bill of lading', 'bg-white', 2.5], ['Proof of delivery', 'bg-white', -2]].map(([t, c, r], i) => <div key={t} data-bit className="absolute inset-x-0 top-0" style={{ top: i * 62 }}><div className={`mx-auto h-[200px] w-[86%] rounded-[20px] p-5 shadow-[0_8px_30px_-8px_rgb(7_31_36/.25)] ${c}`} style={{ transform: `rotate(${r}deg)` }}><b>{t}</b><i className="mt-4 block h-2 w-3/4 rounded bg-mint" /><i className="mt-3 block h-2 w-1/2 rounded bg-mint" /></div></div>)}
+    <div data-bit className="absolute inset-x-0" style={{ top: 190 }}><div className="mx-auto w-[86%] rotate-2 rounded-[20px] bg-ink p-6 text-white shadow-[0_18px_40px_-10px_rgb(7_31_36/.5)]"><p>Invoice</p><b className="title mt-3 block text-[46px] leading-none!">$2,050</b><p className="mt-5 flex items-center gap-2.5 font-semibold"><Check className="bg-apricot text-ink" />Ready to send</p></div></div>
   </div>
 );
 const art = [Rate, Credit, Packet, Bill];
@@ -61,16 +61,16 @@ export default function DeskStage() {
       <div className="wrap pb-6 pt-24 md:pt-32"><Title className="max-w-[14ch]">Four jobs you can stop doing in the cab</Title></div>
       <div data-desk className="hidden h-[480vh] stage:block">
         <div className="wrap sticky top-0 grid h-screen grid-cols-[6px_1fr_minmax(0,500px)] items-center gap-14">
-          <div className="h-[300px] w-1.5 overflow-hidden rounded-full bg-lilac"><i data-progress className="block h-full origin-top rounded-full bg-cobalt" /></div>
+          <div className="h-[300px] w-1.5 overflow-hidden rounded-full bg-mint"><i data-progress className="block h-full origin-top rounded-full bg-teal" /></div>
           <div className="relative h-[440px]">{desk.map(d => <div key={d.title} data-text className="absolute inset-0 flex flex-col justify-center"><Copy d={d} /></div>)}</div>
           <div className="relative grid h-[600px] place-items-center">
-            <div data-disc aria-hidden="true" className="absolute aspect-square w-[108%] rounded-[34%] bg-lilac" />
+            <div data-disc aria-hidden="true" className="absolute aspect-square w-[108%] rounded-[34%] bg-mint" />
             {art.map((A, i) => <div key={i} data-art className="absolute w-[400px]"><A /></div>)}
           </div>
         </div>
       </div>
       <div className="wrap grid gap-20 pb-24 pt-10 stage:hidden">
-        {desk.map((d, i) => { const A = art[i]; return <div key={d.title} data-m className="grid items-center gap-9 md:grid-cols-2"><div><Copy d={d} /></div><div data-mart className="rounded-[30px] bg-lilac p-5 sm:p-8"><A /></div></div>; })}
+        {desk.map((d, i) => { const A = art[i]; return <div key={d.title} data-m className="grid items-center gap-9 md:grid-cols-2"><div><Copy d={d} /></div><div data-mart className="rounded-[30px] bg-mint p-5 sm:p-8"><A /></div></div>; })}
       </div>
     </section>
   );

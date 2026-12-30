@@ -6,12 +6,12 @@ import { gsap, useGSAP, WIDE } from '@/lib/gsap';
 import { equipment } from '@/lib/site';
 
 const skins = [
-  ['bg-cobalt text-white', { '--a': '#ffb48f', '--b': '#fff', '--k': '#0b0e2c', '--g': '#e2e6ff' }],
-  ['bg-lilac', { '--a': '#2f3cff', '--b': '#fff', '--k': '#0b0e2c', '--g': '#c9d0ff' }],
-  ['bg-ink text-white', { '--a': '#7d88ff', '--b': '#ffb48f', '--k': '#4a5196', '--g': '#e2e6ff' }],
-  ['bg-apricot', { '--a': '#2f3cff', '--b': '#fff', '--k': '#0b0e2c', '--g': '#e2e6ff' }],
-  ['bg-lilac', { '--a': '#0b0e2c', '--b': '#2f3cff', '--k': '#3b4078', '--g': '#ffb48f' }],
-  ['bg-cobalt text-white', { '--a': '#fff', '--b': '#c9d0ff', '--k': '#0b0e2c', '--g': '#ffb48f' }],
+  ['bg-teal text-white', { '--a': '#ffb48f', '--b': '#fff', '--k': '#071f24', '--g': '#dcefee' }],
+  ['bg-mint', { '--a': '#0b6468', '--b': '#fff', '--k': '#071f24', '--g': '#bfe0de' }],
+  ['bg-ink text-white', { '--a': '#5cc4c1', '--b': '#ffb48f', '--k': '#3d7f84', '--g': '#dcefee' }],
+  ['bg-apricot', { '--a': '#0b6468', '--b': '#fff', '--k': '#071f24', '--g': '#dcefee' }],
+  ['bg-mint', { '--a': '#071f24', '--b': '#0b6468', '--k': '#2b585d', '--g': '#ffb48f' }],
+  ['bg-teal text-white', { '--a': '#fff', '--b': '#bfe0de', '--k': '#071f24', '--g': '#ffb48f' }],
 ];
 /* The section's height is the sideways distance: six 600px cards plus gaps, less the screen.
    Scroll down, the line-up drives sideways and the wheels turn with it. Swipe on a phone. */

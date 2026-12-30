@@ -25,18 +25,18 @@ export default function LiveDesk() {
   }, { scope: root, dependencies: [at], revertOnUpdate: true });
 
   return (
-    <div ref={root} className="overflow-hidden rounded-[28px] bg-white text-left text-ink shadow-[0_40px_90px_-30px_rgb(11_14_44/.45),0_0_0_1px_var(--color-line)]">
+    <div ref={root} className="overflow-hidden rounded-[28px] bg-white text-left text-ink shadow-[0_40px_90px_-30px_rgb(7_31_36/.45),0_0_0_1px_var(--color-line)]">
       <div role="group" aria-label="Example loads" className="grid grid-cols-3 border-b border-line">
         {runs.map((r, i) => (
-          <button key={r.tab} type="button" aria-pressed={i === at} onClick={() => setAt(i)} className={`relative min-h-14 text-[16px] font-semibold transition-colors ${i === at ? 'text-ink' : 'text-muted hover:bg-mist'}`}>{r.tab}{i === at && <i data-bar className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-cobalt" />}</button>
+          <button key={r.tab} type="button" aria-pressed={i === at} onClick={() => setAt(i)} className={`relative min-h-14 text-[16px] font-semibold transition-colors ${i === at ? 'text-ink' : 'text-muted hover:bg-mist'}`}>{r.tab}{i === at && <i data-bar className="absolute inset-x-0 bottom-0 h-[3px] origin-left bg-teal" />}</button>
         ))}
       </div>
       <div className="grid md:grid-cols-[330px_1fr]">
-        <div className="bg-lilac p-5 md:p-7">
+        <div className="bg-mint p-5 md:p-7">
           <div className="mx-auto flex h-[400px] max-w-[290px] flex-col overflow-hidden rounded-[34px] border-[7px] border-ink bg-white">
-            <div className="flex items-center gap-2.5 border-b border-line px-4 py-3"><span className="grid size-9 place-items-center rounded-full bg-cobalt"><Mark color="#fff" className="w-5" /></span><p className="text-[15px] font-semibold leading-tight">HI-S dispatch</p></div>
+            <div className="flex items-center gap-2.5 border-b border-line px-4 py-3"><span className="grid size-9 place-items-center rounded-full bg-teal"><Mark color="#fff" className="w-5" /></span><p className="text-[15px] font-semibold leading-tight">HI-S dispatch</p></div>
             <div className="flex flex-1 flex-col justify-end gap-2 p-3">
-              {run.steps.map(([, , m], i) => m && <p key={i} data-bubble={i} className={`max-w-[86%] rounded-[17px] px-3.5 py-2 text-[14.5px] leading-[1.35] ${m[0] === 'you' ? 'self-end rounded-br-[5px] bg-cobalt text-white' : 'self-start rounded-bl-[5px] bg-lilac'}`}>{m[1]}</p>)}
+              {run.steps.map(([, , m], i) => m && <p key={i} data-bubble={i} className={`max-w-[86%] rounded-[17px] px-3.5 py-2 text-[14.5px] leading-[1.35] ${m[0] === 'you' ? 'self-end rounded-br-[5px] bg-teal text-white' : 'self-start rounded-bl-[5px] bg-mint'}`}>{m[1]}</p>)}
             </div>
           </div>
         </div>
@@ -45,7 +45,7 @@ export default function LiveDesk() {
           <ol className="mt-6">
             {run.steps.map(([t, s], i) => (
               <li key={t} data-row className="relative flex gap-4 pb-4 last:pb-0">
-                {i < run.steps.length - 1 && <><i className="absolute bottom-0 left-[11px] top-7 w-0.5 bg-line" /><i data-rail className="absolute bottom-0 left-[11px] top-7 w-0.5 origin-top bg-cobalt" /></>}
+                {i < run.steps.length - 1 && <><i className="absolute bottom-0 left-[11px] top-7 w-0.5 bg-line" /><i data-rail className="absolute bottom-0 left-[11px] top-7 w-0.5 origin-top bg-teal" /></>}
                 <span className="relative z-10 size-6 shrink-0 rounded-full bg-line"><span data-tick className="block"><Check /></span></span>
                 <div data-body className="min-w-0"><p className="font-semibold leading-6">{t}</p><p className="text-[15.5px] leading-[1.45] text-muted">{s}</p></div>
               </li>

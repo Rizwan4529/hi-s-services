@@ -38,28 +38,28 @@ export default function WeekMap() {
 
   return (
     <section id="week" ref={root} className="bg-ink text-white">
-      <div className="wrap pt-24 md:pt-36"><Title className="max-w-[15ch]">We plan the week, not just the load</Title><p className="mt-6 max-w-[540px] text-[18px] leading-[1.55] text-[#c3c8ee]">The next pickup should be close to where you unload, and the last one should point you home.</p></div>
+      <div className="wrap pt-24 md:pt-36"><Title className="max-w-[15ch]">We plan the week, not just the load</Title><p className="mt-6 max-w-[540px] text-[18px] leading-[1.55] text-[#b5d3d3]">The next pickup should be close to where you unload, and the last one should point you home.</p></div>
       <div data-stage className="motion-safe:h-[340vh]">
         <div className="wrap grid content-center gap-5 py-10 motion-safe:sticky motion-safe:top-0 motion-safe:h-svh lg:grid-cols-[1fr_380px] lg:items-center lg:gap-12">
           <svg viewBox={`0 0 ${size[0]} ${size[1]}`} className="w-full overflow-visible" role="img" aria-label="Map of a four-load loop from Atlanta to Dallas, Denver, Chicago and back to Atlanta">
-            <path data-field d={field} stroke="#3a4180" strokeWidth="6.4" strokeLinecap="round" />
-            {legs.map(d => <path key={d} data-leg d={d} fill="none" stroke="#7d88ff" strokeWidth="6" strokeLinecap="round" />)}
+            <path data-field d={field} stroke="#215359" strokeWidth="6.4" strokeLinecap="round" />
+            {legs.map(d => <path key={d} data-leg d={d} fill="none" stroke="#5cc4c1" strokeWidth="6" strokeLinecap="round" />)}
             <circle data-ring cx={stops[0][0]} cy={stops[0][1]} r="10" fill="none" stroke="#ffb48f" strokeWidth="4" />
-            {stops.slice(0, 4).map(([x, y], i) => <g key={i}><circle data-stop cx={x} cy={y} r="11" fill={i ? '#fff' : '#ffb48f'} stroke="#0b0e2c" strokeWidth="5" /><text x={x + label[i][0]} y={y + label[i][1]} textAnchor={i === 2 ? 'end' : i === 1 ? 'end' : 'start'} fill="#fff" fontSize="31" fontWeight="600" className="font-display">{i ? week[i - 1].to : 'Atlanta, home'}</text></g>)}
+            {stops.slice(0, 4).map(([x, y], i) => <g key={i}><circle data-stop cx={x} cy={y} r="11" fill={i ? '#fff' : '#ffb48f'} stroke="#071f24" strokeWidth="5" /><text x={x + label[i][0]} y={y + label[i][1]} textAnchor={i === 2 ? 'end' : i === 1 ? 'end' : 'start'} fill="#fff" fontSize="31" fontWeight="600" className="font-display">{i ? week[i - 1].to : 'Atlanta, home'}</text></g>)}
             <g data-truck transform={`translate(${stops[0][0]} ${stops[0][1]})`}><rect x="-24" y="-11" width="33" height="22" rx="5" fill="#fff" /><path d="M11-11h7a7 7 0 0 1 7 7v8a7 7 0 0 1-7 7h-7z" fill="#ffb48f" /></g>
           </svg>
           <div>
             <ol className="grid grid-cols-2 gap-2 lg:grid-cols-1">
               {week.map(w => (
-                <li key={w.day} data-card className="relative overflow-hidden rounded-[18px] bg-[#1a1f4d] px-4 py-3 lg:px-5 lg:py-4"><i data-fill className="absolute inset-x-0 bottom-0 h-1 origin-left bg-apricot" />
+                <li key={w.day} data-card className="relative overflow-hidden rounded-[18px] bg-[#0f343a] px-4 py-3 lg:px-5 lg:py-4"><i data-fill className="absolute inset-x-0 bottom-0 h-1 origin-left bg-apricot" />
                   <div className="flex flex-wrap justify-between gap-x-3 font-semibold leading-tight"><span>{w.from} to {w.to}</span><span>{money(w.pay)}</span></div>
-                  <p className="mt-1 text-[15px] leading-snug text-[#c3c8ee]">{w.day}, {w.empty} empty miles first</p></li>
+                  <p className="mt-1 text-[15px] leading-snug text-[#b5d3d3]">{w.day}, {w.empty} empty miles first</p></li>
               ))}
             </ol>
             <dl className="mt-4 grid grid-cols-3 gap-3 lg:mt-6">
-              {[['pay', 'Week’s pay', money(sum('pay'))], ['loaded', 'Loaded miles', sum('loaded').toLocaleString('en-US')], ['empty', 'Empty miles', sum('empty')]].map(([k, l, v]) => <div key={k} className="flex flex-col-reverse"><dt className="text-[15px] text-[#c3c8ee]">{l}</dt><dd {...{ [`data-${k}`]: '' }} className={`title text-[clamp(1.7rem,3vw,2.4rem)] tabular-nums ${k === 'empty' ? 'text-apricot' : ''}`}>{v}</dd></div>)}
+              {[['pay', 'Week’s pay', money(sum('pay'))], ['loaded', 'Loaded miles', sum('loaded').toLocaleString('en-US')], ['empty', 'Empty miles', sum('empty')]].map(([k, l, v]) => <div key={k} className="flex flex-col-reverse"><dt className="text-[15px] text-[#b5d3d3]">{l}</dt><dd {...{ [`data-${k}`]: '' }} className={`title text-[clamp(1.7rem,3vw,2.4rem)] tabular-nums ${k === 'empty' ? 'text-apricot' : ''}`}>{v}</dd></div>)}
             </dl>
-            <p className="mt-3 text-[14px] text-[#c3c8ee]">Example week. Pay and miles are for illustration.</p>
+            <p className="mt-3 text-[14px] text-[#b5d3d3]">Example week. Pay and miles are for illustration.</p>
           </div>
         </div>
       </div>

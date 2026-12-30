@@ -16,7 +16,7 @@ export default function Marquee() {
   }, { scope: root });
   return (
     <div ref={root} className="overflow-hidden py-16 md:py-24" role="img" aria-label={words.join(', ')}>
-      <div data-track className="flex w-max" aria-hidden="true">{[0, 1].map(k => <div key={k} className="flex">{words.map((w, i) => <span key={w} className="title flex items-center whitespace-nowrap text-[clamp(2rem,4.4vw,3.6rem)]">{w}<i className={`mx-8 h-[0.34em] w-[1.1em] rounded-full ${i % 2 ? 'bg-apricot' : 'bg-cobalt'}`} /></span>)}</div>)}</div>
+      <div data-track className="flex w-max" aria-hidden="true">{[0, 1].map(k => <div key={k} className="flex">{words.map((w, i) => <span key={w} className="title flex items-center whitespace-nowrap text-[clamp(2rem,4.4vw,3.6rem)]">{w}<i className={`mx-8 h-[0.34em] w-[1.1em] rounded-full ${i % 2 ? 'bg-apricot' : 'bg-teal'}`} /></span>)}</div>)}</div>
     </div>
   );
 }

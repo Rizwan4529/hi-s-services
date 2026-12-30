@@ -10,7 +10,7 @@ export const metadata = {
   description,
   openGraph: { title: 'HI-S Services | Truck dispatch', description, type: 'website' },
 };
-export const viewport = { themeColor: '#2f3cff' };
+export const viewport = { themeColor: '#0b6468' };
 
 export default function RootLayout({ children }) {
   return (

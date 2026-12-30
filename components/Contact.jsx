@@ -25,7 +25,7 @@ export default function Contact() {
   const field = 'mt-1.5 block h-13 w-full rounded-[14px] border-0 bg-mist px-4 text-[17px] font-normal text-ink placeholder:text-muted';
   return (
     <section id="contact" ref={root} className="px-3 pb-3 md:px-5 md:pb-5">
-      <div data-panel className="relative overflow-hidden rounded-[44px] bg-cobalt px-5 py-24 text-center text-white md:py-32">
+      <div data-panel className="relative overflow-hidden rounded-[44px] bg-teal px-5 py-24 text-center text-white md:py-32">
         {chips.map(([t, l, y, s]) => <span key={t} data-chip data-speed={s} aria-hidden="true" className="absolute hidden lg:block" style={{ left: `min(${l}, calc(100% - 190px))`, top: y }}><span className="block rounded-[20px] rounded-bl-[6px] bg-deep px-5 py-3 text-[17px]">{t}</span></span>)}
         <div className="relative mx-auto max-w-[900px]">
           <Title className="text-[clamp(2.7rem,7vw,6.2rem)]!">Your truck’s ready. Let’s load it.</Title>
@@ -38,7 +38,7 @@ export default function Contact() {
             <label htmlFor="f-lane" className="font-semibold">Where do you like to run?<input id="f-lane" name="lanes" placeholder="Southeast, home on weekends" className={field} /></label>
             <p id="f-err" role="alert" className="font-semibold text-[#b3261e] empty:hidden sm:col-span-2">{err}</p>
             <div className="sm:col-span-2"><Button type="submit" look="ink">Write my text</Button></div>
-            {msg && <div aria-live="polite" className="rounded-[22px] bg-lilac p-6 sm:col-span-2"><p className="text-[18px] font-medium wrap-anywhere">{msg}</p><div className="mt-5 flex flex-wrap gap-3"><Button href={`${phone.sms}?&body=${encodeURIComponent(msg)}`}>Open in Messages</Button><Button type="button" look="white" onClick={copy}>{copied || 'Copy text'}</Button></div><p className="mt-4 text-[15px] text-muted">Send it to {phone.label}. Nothing goes out until you press send on your phone.</p></div>}
+            {msg && <div aria-live="polite" className="rounded-[22px] bg-mint p-6 sm:col-span-2"><p className="text-[18px] font-medium wrap-anywhere">{msg}</p><div className="mt-5 flex flex-wrap gap-3"><Button href={`${phone.sms}?&body=${encodeURIComponent(msg)}`}>Open in Messages</Button><Button type="button" look="white" onClick={copy}>{copied || 'Copy text'}</Button></div><p className="mt-4 text-[15px] text-muted">Send it to {phone.label}. Nothing goes out until you press send on your phone.</p></div>}
           </form>
         </div>
       </div>
