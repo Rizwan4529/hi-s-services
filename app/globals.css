@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Same condition as WIDE in lib/gsap.js: room for the full-screen stages, and motion allowed.
+   Stages are held with position: sticky inside a tall wrapper, never with ScrollTrigger's pin,
+   so resizing the window can't shift the sections below them. */
+@custom-variant stage (@media (min-width: 1024px) and (min-height: 600px) and (prefers-reduced-motion: no-preference));
+
+@theme {
+  --color-cobalt: #2f3cff;
+  --color-deep: #1d27c4;
+  --color-ink: #0b0e2c;
+  --color-muted: #4c5073;
+  --color-lilac: #e2e6ff;
+  --color-mist: #f5f6fe;
+  --color-line: #d5d9f3;
+  --color-apricot: #ffb48f;
+  --font-display: var(--font-funnel-display), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-funnel-sans), "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html { background: #fff; -webkit-text-size-adjust: 100%; }
+  body { @apply overflow-x-clip bg-white font-sans text-[17px] leading-[1.6] text-ink antialiased; }
+  button, summary, a, select { @apply cursor-pointer; }
+  ::selection { background: var(--color-apricot); color: var(--color-ink); }
+  :focus-visible { outline: 3px solid var(--color-apricot); outline-offset: 3px; border-radius: 8px; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@utility wrap { @apply mx-auto w-full max-w-[1280px] px-5 md:px-8; }
+@utility title { @apply font-display font-semibold leading-[1.02] tracking-[-0.035em] text-balance; }
+@utility no-bar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+
+/* GSAP reveals these. They stay visible without JS or with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-hero] { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
