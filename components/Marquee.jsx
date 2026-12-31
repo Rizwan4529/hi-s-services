@@ -2,7 +2,7 @@
 import { useRef } from 'react';
 import { gsap, ScrollTrigger, useGSAP, MOTION } from '@/lib/gsap';
 
-const words = ['Rate negotiation', 'Broker credit checks', 'Carrier packets', 'Route planning', 'Check calls', 'Billing paperwork', 'No forced dispatch'];
+const words = ['Open 24/7', 'Rate negotiation', 'Broker credit checks', 'Carrier packets', 'Route planning', 'No forced dispatch', 'Check calls', 'Billing paperwork'];
 /* Drifts on its own, speeds up and changes direction with your scroll */
 export default function Marquee() {
   const root = useRef(null);

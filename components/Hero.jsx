@@ -58,7 +58,7 @@ export default function Hero() {
 
       <div data-copy className="wrap relative pt-[clamp(6.5rem,14svh,9rem)] text-center text-white">
         <h1 data-hero className="title mx-auto text-[clamp(2.8rem,min(8.2vw,12.4svh),7.4rem)] leading-[0.98]!">You run the road. <br />We run the desk.</h1>
-        <p data-hero data-fade className="mx-auto mt-4 max-w-[620px] text-[18px] leading-[1.45] md:text-[20px]">HI-S Services finds your loads, pushes the rate and handles the paperwork. You approve every load.</p>
+        <p data-hero data-fade className="mx-auto mt-4 max-w-[620px] text-[18px] leading-[1.45] md:text-[20px]">HI-S Services finds your loads, pushes the rate and handles the paperwork, 24/7. You approve every load.</p>
         <div data-hero data-fade className="mt-5 flex flex-wrap justify-center gap-3"><Button href="#contact" look="apricot">Set up your truck</Button><Button href="#live" look="white">See what we do</Button></div>
       </div>
     </section>
